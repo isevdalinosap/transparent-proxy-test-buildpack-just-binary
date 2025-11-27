@@ -1,0 +1,13 @@
+---
+applications:
+- name: my-app-with-proxy-binary
+  memory: 512M
+  buildpacks:
+    # Transparent proxy buildpack FIRST (compiles binary only)
+    - https://github.com/isevdalinosap/transparent-proxy-test-buildpack-just-binary.git
+    # Your main application buildpack (e.g., Node.js, Python, Java)
+    - nodejs_buildpack
+  env:
+    TRANSPARENT_PROXY_PORT: 8081
+  # The transparent proxy binary will be compiled and available
+  # but NOT started automatically - you can start it manually if needed

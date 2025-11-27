@@ -1,0 +1,33 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# GoLand
+.idea/
+
+# VS Code
+.vscode/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# Build artifacts
+/transparent-proxy-bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
